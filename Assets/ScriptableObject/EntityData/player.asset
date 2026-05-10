@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fa305c045ec2384a81b77a61af127a4, type: 3}
+  m_Name: player
+  m_EditorClassIdentifier: 
+  nickName: Player
+  healthMax: 8
+  paMax: 3
+  gold: 0
+  critic: 0
+  sprites:
+  - {fileID: -7439040190048182823, guid: b810fc044fe1275408853543eab0fd56, type: 3}
+  - {fileID: 416999869675970898, guid: b810fc044fe1275408853543eab0fd56, type: 3}
+  - {fileID: 1128101654, guid: b810fc044fe1275408853543eab0fd56, type: 3}
+  - {fileID: 451675684, guid: b810fc044fe1275408853543eab0fd56, type: 3}
+  baseWeaponData: {fileID: 11400000, guid: 54095132fdfba7244b91bb905f155aa7, type: 2}
+  rightWeaponData: {fileID: 11400000, guid: 5f614847d77fd954aae3518a4faa6b7a, type: 2}
+  leftWeaponData: {fileID: 0}

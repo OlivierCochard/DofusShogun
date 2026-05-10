@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a5a24156d46e3aa4da96b872852ab2c6, type: 3}
+  m_Name: big
+  m_EditorClassIdentifier: 
+  cellAvailablePercentage: {x: 60, y: 70}
+  wallRule: {x: 3, y: 0}
+  voidRule: {x: 7, y: 30}
+  voidSprite_0:
+  - {fileID: -5447872264763531001, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: 5311961610674702011, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: -7947404363017398566, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: -5445195234168631965, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: -4838211567479515544, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: 8745745577081054077, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  voidSprite_1:
+  - {fileID: -9116619198253506381, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: -3732074136435063916, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: -1251044712121550583, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: 2138098778978989943, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: -1889874531589840097, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  - {fileID: 8745745577081054077, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  floorSprite_0: {fileID: 4179195554636634214, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  floorSprite_1: {fileID: -1732760414262105702, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  wallSprite: {fileID: -4921150454277173055, guid: 3a15157e79c14f449b05b83c6bf67dd3, type: 3}
+  sideSprite: {fileID: 909331812714334997, guid: 432d8d3b3ec39c34b91094828cb6a6c8, type: 3}
+  mapSize: 10

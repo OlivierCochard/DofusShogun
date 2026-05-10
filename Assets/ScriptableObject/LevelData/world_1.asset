@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 18e35d5d15b97504d9da5af0c12b7cc9, type: 3}
+  m_Name: world_1
+  m_EditorClassIdentifier: 
+  ruleGenerationData: {fileID: 11400000, guid: 4865479c9ee39294ea2532bf6025f419, type: 2}
+  enemysData:
+  - {fileID: 11400000, guid: 111d8e9b291d200428bc351be721a2eb, type: 2}
+  bossData: {fileID: 0}
+  enemysAmount_0: 010000000200000002000000
+  enemysAmount_1: 
+  enemysAmount_2: 
